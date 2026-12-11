@@ -1,0 +1,7 @@
+# configuração real do seu projeto (copie de config.example.js)
+config.js
+.DS_Store
+Thumbs.db
+desktop.ini
+# anotações do dono do site (não publicar)
+NOTAS.md
